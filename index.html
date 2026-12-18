@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USDT Cloud Mining — Earn Daily Returns</title>
+
+<!-- ===== AD PROVIDER SCRIPTS (replace IDs with your own) ===== -->
+<!-- Adsterra Popunder -->
+<script type="text/javascript" src="//pl00000000.profitablegatecpm.com/00/00/00/00000000000000000000000000000000.js"></script>
+<!-- PopAds -->
+<script type="text/javascript" data-cfasync="false" src="//dcbbwymp1bhlf.online/00/00/00/00000000000000000000000000000000.js"></script>
+<!-- HilltopAds -->
+<script src="//00.000.000.000/00000000000000000000000000000000.js"></script>
+
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --panel-2: #1c232d;
+    --border: #2a313c;
+    --text: #e6edf3;
+    --text-dim: #8b949e;
+    --green: #00d68f;
+    --green-dim: #0a3d2e;
+    --gold: #f0b90b;
+    --red: #f85149;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 15px;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.2rem; }
+
+  .topbar {
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    padding: 0.8rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .logo { display: flex; align-items: center; gap: 0.6rem; font-weight: 700; font-size: 1.05rem; }
+  .logo-mark {
+    width: 30px; height: 30px; border-radius: 7px;
+    background: var(--green);
+    display: flex; align-items: center; justify-content: center;
+    color: #0d1117; font-weight: 800; font-size: 0.95rem;
+  }
+
+  .btn {
+    display: inline-block;
+    background: var(--green);
+    color: #0d1117;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.8rem 1.6rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.15s, transform 0.1s;
+  }
+  .btn:hover { background: #00b87a; }
+  .btn:active { transform: translateY(1px); }
+  .btn-sm { padding: 0.5rem 1.1rem; font-size: 0.85rem; }
+  .btn-gold { background: var(--gold); color: #0d1117; }
+  .btn-gold:hover { background: #d9a600; }
+  .btn-outline {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-outline:hover { border-color: var(--green); color: var(--green); }
+
+  .ticker {
+    background: var(--green-dim);
+    border-bottom: 1px solid #0f6b4d;
+    font-size: 0.85rem;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 0.45rem 0;
+  }
+  .ticker-track {
+    display: inline-block;
+    animation: scroll 28s linear infinite;
+    color: #7ee8c0;
+  }
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  .hero {
+    padding: 3.2rem 0 2.5rem;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+  .hero h1 {
+    font-size: clamp(1.9rem, 4vw, 2.7rem);
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+  }
+  .hero h1 span { color: var(--green); }
+  .hero p { color: var(--text-dim); font-size: 1.05rem; margin-bottom: 1.6rem; max-width: 44ch; }
+  .hero-cta { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+  .hero-stats {
+    display: flex; gap: 2rem; margin-top: 2rem;
+    padding-top: 1.5rem; border-top: 1px solid var(--border);
+  }
+  .hstat-num { font-size: 1.5rem; font-weight: 800; color: var(--green); }
+  .hstat-label { font-size: 0.78rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; }
+
+  .calc {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.6rem;
+  }
+  .calc h3 { font-size: 1rem; margin-bottom: 1rem; }
+  .calc-row { margin-bottom: 1.1rem; }
+  .calc-row label { display: block; font-size: 0.8rem; color: var(--text-dim); margin-bottom: 0.4rem; }
+  .calc-row input[type="range"] { width: 100%; accent-color: var(--green); }
+  .calc-row select {
+    width: 100%; background: var(--panel-2); border: 1px solid var(--border);
+    color: var(--text); padding: 0.6rem; border-radius: 8px; font-size: 0.9rem;
+  }
+  .calc-out {
+    background: var(--green-dim);
+    border: 1px solid #0f6b4d;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    margin-top: 1rem;
+  }
+  .calc-out .big { font-size: 1.9rem; font-weight: 800; color: var(--green); }
+  .calc-out .small { font-size: 0.78rem; color: #7ee8c0; }
+
+  .ad-slot {
+    background: var(--panel);
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    margin: 1.2rem 0;
+    position: relative;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ad-slot::before {
+    content: "AD";
+    position: absolute; top: 0.4rem; left: 0.6rem;
+    font-size: 0.62rem; letter-spacing: 0.1em;
+    color: #5a6472;
+  }
+  .ad-slot-inner { width: 100%; }
+  .ad-banner {
+    background: linear-gradient(90deg, #1a2332, #241a2e);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.1rem 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 1.2rem 0;
+  }
+  .ad-banner .ad-title { font-weight: 700; font-size: 0.95rem; }
+  .ad-banner .ad-sub { font-size: 0.78rem; color: var(--text-dim); }
+
+  .section { padding: 2.8rem 0; border-top: 1px solid var(--border); }
+  .section-head { text-align: center; margin-bottom: 2rem; }
+  .section-head .eyebrow {
+    font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--green); font-weight: 700; margin-bottom: 0.6rem;
+  }
+  .section-head h2 { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 800; margin-bottom: 0.6rem; }
+  .section-head p { color: var(--text-dim); max-width: 52ch; margin: 0 auto; }
+
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .plan {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .plan.featured { border-color: var(--green); background: linear-gradient(180deg, #10251c, var(--panel)); }
+  .plan .plan-name { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-dim); margin-bottom: 0.5rem; }
+  .plan .plan-price { font-size: 1.8rem; font-weight: 800; margin-bottom: 0.3rem; }
+  .plan .plan-price span { font-size: 0.9rem; color: var(--text-dim); font-weight: 500; }
+  .plan .plan-per { font-size: 0.82rem; color: var(--green); margin-bottom: 1rem; }
+  .plan ul { list-style: none; margin-bottom: 1.4rem; flex-grow: 1; }
+  .plan li { font-size: 0.88rem; color: var(--text-dim); padding: 0.35rem 0; }
+  .plan li::before { content: "✓ "; color: var(--green); font-weight: 700; }
+  .plan .btn { width: 100%; text-align: center; }
+
+  .dash {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+  }
+  .dash-card {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+  }
+  .dash-card .d-label { font-size: 0.75rem; color: var(--text-dim); margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .dash-card .d-val { font-size: 1.3rem; font-weight: 800; color: var(--green); }
+  .dash-card .d-sub { font-size: 0.72rem; color: var(--text-dim); margin-top: 0.3rem; }
+
+  .feed {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.2rem;
+    max-height: 260px;
+    overflow-y: auto;
+  }
+  .feed-item {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.55rem 0; border-bottom: 1px solid var(--border);
+    font-size: 0.82rem;
+  }
+  .feed-item:last-child { border-bottom: none; }
+  .feed-item .addr { color: var(--text-dim); font-family: monospace; }
+  .feed-item .amt { color: var(--green); font-weight: 700; }
+
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+  .step {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.3rem;
+    text-align: center;
+  }
+  .step-num {
+    width: 34px; height: 34px; border-radius: 50%;
+    background: var(--green-dim); color: var(--green);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; margin: 0 auto 0.7rem;
+  }
+  .step h4 { font-size: 0.95rem; margin-bottom: 0.35rem; }
+  .step p { font-size: 0.8rem; color: var(--text-dim); }
+
+  .deposit-box {
+    background: var(--panel);
+    border: 1px solid var(--green);
+    border-radius: 14px;
+    padding: 1.8rem;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .deposit-box h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+  .deposit-box .sub { color: var(--text-dim); font-size: 0.88rem; margin-bottom: 1.3rem; }
+  .net-badge {
+    display: inline-block;
+    background: var(--gold);
+    color: #0d1117;
+    font-weight: 700;
+    font-size: 0.72rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 5px;
+    margin-bottom: 0.9rem;
+    letter-spacing: 0.04em;
+  }
+  .addr-row {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem;
+    font-family: monospace;
+    font-size: 0.82rem;
+    word-break: break-all;
+    color: var(--green);
+    margin-bottom: 0.9rem;
+  }
+  .qr-placeholder {
+    width: 150px; height: 150px;
+    background: repeating-linear-gradient(45deg, #1c232d 0 8px, #161b22 8px 16px);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin: 0 auto 1.2rem;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.7rem; color: var(--text-dim);
+  }
+  .copy-btn { width: 100%; margin-bottom: 0.6rem; }
+  .confirm-note {
+    font-size: 0.78rem; color: var(--text-dim); text-align: center;
+    margin-top: 0.6rem;
+  }
+
+  .faq-item { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+  .faq-q {
+    display: flex; justify-content: space-between; align-items: center;
+    cursor: pointer; font-weight: 600; font-size: 0.95rem;
+  }
+  .faq-a { color: var(--text-dim); font-size: 0.88rem; max-height: 0; overflow: hidden; transition: max-height 0.25s; }
+  .faq-item.open .faq-a { max-height: 200px; padding-top: 0.6rem; }
+  .faq-q .plus { color: var(--green); font-size: 1.2rem; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 0;
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    text-align: center;
+  }
+  footer a { color: var(--text-dim); text-decoration: none; }
+
+  .toast {
+    position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%) translateY(120%);
+    background: var(--green); color: #0d1117; font-weight: 700;
+    padding: 0.8rem 1.4rem; border-radius: 8px; font-size: 0.88rem;
+    transition: transform 0.25s; z-index: 100;
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; }
+    .plans { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .dash { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) {
+    .steps { grid-template-columns: 1fr; }
+    .hero-stats { flex-wrap: wrap; gap: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="logo">
+      <div class="logo-mark">U</div>
+      <span>USDT Cloud Mining</span>
+    </div>
+    <a href="#deposit" class="btn btn-sm">Start Mining</a>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track" id="tickerTrack"></div>
+</div>
+
+<!-- HERO -->
+<section class="wrap hero">
+  <div>
+    <h1>Mine <span>USDT</span> from your phone. <span>5 USDT</span> to start.</h1>
+    <p>Our cloud hashrate pools run 24/7 across three regions. Deposit once, watch your balance grow every second. Withdraw anytime to your wallet.</p>
+    <div class="hero-cta">
+      <a href="#deposit" class="btn">Start Mining — 5 USDT</a>
+      <a href="#plans" class="btn btn-outline">View Plans</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hstat-num">184,205</div>
+        <div class="hstat-label">Active Miners</div>
+      </div>
+      <div>
+        <div class="hstat-num">$42.8M</div>
+        <div class="hstat-label">Paid Out</div>
+      </div>
+      <div>
+        <div class="hstat-num">99.98%</div>
+        <div class="hstat-label">Uptime</div>
+      </div>
+    </div>
+  </div>
+  <div class="calc">
+    <h3>Profit Calculator</h3>
+    <div class="calc-row">
+      <label>Deposit amount: <strong id="amtLabel">5 USDT</strong></label>
+      <input type="range" id="amtRange" min="5" max="5000" value="5" step="5">
+    </div>
+    <div class="calc-row">
+      <label>Plan duration</label>
+      <select id="durSelect">
+        <option value="7">7 days — 1.8% daily</option>
+        <option value="15" selected>15 days — 2.4% daily</option>
+        <option value="30">30 days — 3.1% daily</option>
+      </select>
+    </div>
+    <div class="calc-out">
+      <div class="big" id="profitOut">1.80 USDT</div>
+      <div class="small">estimated total profit</div>
+    </div>
+  </div>
+</section>
+
+<!-- AD BANNER 1 -->
+<div class="wrap">
+  <div class="ad-banner">
+    <div>
+      <div class="ad-title">🔥 Limited: 2x hashrate boost for first 24h</div>
+      <div class="ad-sub">Applies automatically to every new miner. No code needed.</div>
+    </div>
+    <a href="#deposit" class="btn btn-sm btn-gold">Claim Boost</a>
+  </div>
+</div>
+
+<!-- AD SLOT — Adsterra 728x90 (top) -->
+<div class="wrap">
+  <div class="ad-slot">
+    <div class="ad-slot-inner" id="ad-top-banner"></div>
+  </div>
+</div>
+
+<!-- PLANS -->
+<section id="plans" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Mining Plans</div>
+      <h2>Pick a plan. Start earning.</h2>
+      <p>All plans include instant activation, daily payouts, and withdrawal to any USDT wallet.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">5 <span>USDT</span></div>
+        <div class="plan-per">1.8% daily · 7 days</div>
+        <ul>
+          <li>Total return 12.6%</li>
+          <li>Instant activation</li>
+          <li>Daily auto-payout</li>
+          <li>Withdraw anytime</li>
+        </ul>
+        <a href="#deposit" class="btn">Start Starter</a>
+      </div>
+      <div class="plan featured">
+        <div class="plan-name">Standard</div>
+        <div class="plan-price">25 <span>USDT</span></div>
+        <div class="plan-per">2.4% daily · 15 days</div>
+        <ul>
+          <li>Total return 36%</li>
+          <li>Priority hashrate</li>
+          <li>Daily auto-payout</li>
+          <li>Withdraw anytime</li>
+        </ul>
+        <a href="#deposit" class="btn">Start Standard</a>
+      </div>
+      <div class="plan">
+        <div class="plan-name">Pro</div>
+        <div class="plan-price">100 <span>USDT</span></div>
+        <div class="plan-per">3.1% daily · 30 days</div>
+        <ul>
+          <li>Total return 93%</li>
+          <li>Dedicated node</li>
+          <li>Daily auto-payout</li>
+          <li>Withdraw anytime</li>
+        </ul>
+        <a href="#deposit" class="btn">Start Pro</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AD SLOT — 300x250 (mid, left) -->
+<div class="wrap">
+  <div class="ad-slot">
+    <div class="ad-slot-inner" id="ad-mid-300x250"></div>
+  </div>
+</div>
+
+<!-- LIVE DASHBOARD -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Live Network</div>
+      <h2>Real-time mining stats</h2>
+    </div>
+    <div class="dash">
+      <div class="dash-card">
+        <div class="d-label">Current Hashrate</div>
+        <div class="d-val" id="dHash">0.00 TH/s</div>
+        <div class="d-sub">pool average</div>
+      </div>
+      <div class="dash-card">
+        <div class="d-label">USDT Mined Today</div>
+        <div class="d-val" id="dMined">0.00</div>
+        <div class="d-sub">across all miners</div>
+      </div>
+      <div class="dash-card">
+        <div class="d-label">Active Miners</div>
+        <div class="d-val" id="dMiners">184,205</div>
+        <div class="d-sub">online now</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE FEED -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Live Payouts</div>
+      <h2>Recent withdrawals</h2>
+    </div>
+    <div class="feed" id="feed"></div>
+  </div>
+</section>
+
+<!-- AD SLOT — 728x90 (mid 2) -->
+<div class="wrap">
+  <div class="ad-slot">
+    <div class="ad-slot-inner" id="ad-mid-banner"></div>
+  </div>
+</div>
+
+<!-- STEPS -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">How It Works</div>
+      <h2>Four steps to your first payout</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Deposit 5 USDT</h4>
+        <p>Send USDT (BEP-20) to the address below.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>Activation</h4>
+        <p>Your plan starts within 1 confirmation.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Mine Daily</h4>
+        <p>Balance grows every second, paid daily.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h4>Withdraw</h4>
+        <p>Send to any USDT wallet, anytime.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOSIT -->
+<section id="deposit" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Start Mining</div>
+      <h2>Send 5 USDT to activate</h2>
+      <p>Minimum deposit is 5 USDT. Higher deposits unlock higher-yield plans automatically.</p>
+    </div>
+    <div class="deposit-box">
+      <span class="net-badge">BEP-20 · BNB SMART CHAIN</span>
+      <h3>USDT Deposit Address</h3>
+      <div class="sub">Send only USDT on the BNB Smart Chain (BEP-20) network to this address.</div>
+      <div class="qr-placeholder">QR CODE</div>
+      <div class="addr-row" id="addrRow">0x9cA8CD71313989c5625ce512a8d3CCeE403952dC</div>
+      <button class="btn copy-btn" id="copyBtn">Copy Address</button>
+      <div class="confirm-note">After sending, your plan activates automatically within 1–3 minutes. Do not close this page.</div>
+    </div>
+  </div>
+</section>
+
+<!-- AD SLOT — 300x250 (bottom) -->
+<div class="wrap">
+  <div class="ad-slot">
+    <div class="ad-slot-inner" id="ad-bottom-300x250"></div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="wrap" style="max-width:760px;">
+    <div class="section-head">
+      <div class="eyebrow">Questions</div>
+      <h2>Frequently asked</h2>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What is the minimum deposit?<span class="plus">+</span></div>
+      <div class="faq-a">5 USDT. That activates the Starter plan and begins mining immediately.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How fast are withdrawals?<span class="plus">+</span></div>
+      <div class="faq-a">Withdrawals are processed within 10 minutes to any USDT wallet. No minimum.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Which network do I use?<span class="plus">+</span></div>
+      <div class="faq-a">BNB Smart Chain (BEP-20). Sending on another network will not be credited.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Is there a lock period?<span class="plus">+</span></div>
+      <div class="faq-a">No. You can withdraw your balance at any time, including your principal.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>USDT Cloud Mining — 24/7 pool operations</div>
+    <div style="margin-top:0.5rem;">Support: support@usdt-mining.example · Terms · Privacy</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Address copied</div>
+
+<script>
+  // ===== AD PROVIDER INJECTION =====
+  function injectAdsterraBanner(containerId, key) {
+    var el = document.getElementById(containerId);
+    if (!el) return;
+    var at = document.createElement('script');
+    at.type = 'text/javascript';
+    at.textContent = "atOptions = {'key':'" + key + "','format':'iframe','height':90,'width':728,'params':{}};";
+    el.appendChild(at);
+    var s = document.createElement('script');
+    s.type = 'text/javascript';
+    s.async = true;
+    s.setAttribute('data-cfasync', 'false');
+    s.src = '//www.highperformanceformat.com/' + key + '/invoke.js';
+    el.appendChild(s);
+  }
+
+  function injectCoinzilla(containerId, zoneId) {
+    var el = document.getElementById(containerId);
+    if (!el) return;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://s.adtelligent.com/coinzilla/' + zoneId + '/invoke.js';
+    el.appendChild(s);
+  }
+
+  function injectAads(containerId, aadsId, w, h) {
+    var el = document.getElementById(containerId);
+    if (!el) return;
+    var iframe = document.createElement('iframe');
+    iframe.setAttribute('data-aa', aadsId);
+    iframe.src = '//ad.a-ads.com/' + aadsId + '?size=' + w + 'x' + h;
+    iframe.style.border = '0';
+    iframe.style.width = w + 'px';
+    iframe.style.height = h + 'px';
+    iframe.style.maxWidth = '100%';
+    el.appendChild(iframe);
+  }
+
+  // --- Slot wiring (swap placeholder IDs for your own) ---
+  injectAdsterraBanner('ad-top-banner', 'YOUR_ADSTERRA_KEY_TOP');
+  injectCoinzilla('ad-mid-300x250', 'YOUR_COINZILLA_ZONE_MID');
+  injectAads('ad-mid-banner', 'YOUR_AADS_ID_BANNER', 728, 90);
+  injectAads('ad-bottom-300x250', 'YOUR_AADS_ID_BOTTOM', 300, 250);
+
+  // ===== Ticker =====
+  const tickerItems = [
+    "0x71a2...9f3e just withdrew 128.40 USDT",
+    "0xb4c1...2a77 deposited 50 USDT",
+    "0x9d02...1f8a just withdrew 41.20 USDT",
+    "0x3c9e...7b14 deposited 25 USDT",
+    "0xe51f...8c02 just withdrew 302.00 USDT",
+    "0x88ab...4d9e deposited 10 USDT",
+    "0x1f7c...6e33 just withdrew 96.75 USDT",
+    "0x6a2d...0b51 deposited 100 USDT"
+  ];
+  const track = document.getElementById('tickerTrack');
+  track.textContent = tickerItems.concat(tickerItems).join("     ·     ") + "     ·     ";
+
+  // ===== Calculator =====
+  const amtRange = document.getElementById('amtRange');
+  const amtLabel = document.getElementById('amtLabel');
+  const durSelect = document.getElementById('durSelect');
+  const profitOut = document.getElementById('profitOut');
+
+  function updateCalc() {
+    const amt = parseFloat(amtRange.value);
+    const days = parseFloat(durSelect.value);
+    const rates = { 7: 0.018, 15: 0.024, 30: 0.031 };
+    const rate = rates[days] || 0.024;
+    amtLabel.textContent = amt + " USDT";
+    profitOut.textContent = (amt * rate * days).toFixed(2) + " USDT";
+  }
+  amtRange.addEventListener('input', updateCalc);
+  durSelect.addEventListener('change', updateCalc);
+  updateCalc();
+
+  // ===== Copy address =====
+  const addr = "0x9cA8CD71313989c5625ce512a8d3CCeE403952dC";
+  const toast = document.getElementById('toast');
+  document.getElementById('copyBtn').addEventListener('click', () => {
+    const done = () => {
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(addr).then(done).catch(() => {
+        const ta = document.createElement('textarea');
+        ta.value = addr;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      });
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = addr;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  // ===== Live dashboard =====
+  const dHash = document.getElementById('dHash');
+  const dMined = document.getElementById('dMined');
+  const dMiners = document.getElementById('dMiners');
+  let miners = 184205;
+  setInterval(() => {
+    dHash.textContent = (118 + Math.random() * 8).toFixed(2) + " TH/s";
+    dMined.textContent = (4200 + Math.random() * 300).toFixed(2);
+    miners += Math.floor(Math.random() * 7) - 2;
+    dMiners.textContent = miners.toLocaleString();
+  }, 2200);
+
+  // ===== Live feed =====
+  const feed = document.getElementById('feed');
+  const hex = "0123456789abcdef";
+  function randAddr() {
+    let s = "0x";
+    for (let i = 0; i < 4; i++) s += hex[Math.floor(Math.random() * 16)];
+    s += "...";
+    for (let i = 0; i < 4; i++) s += hex[Math.floor(Math.random() * 16)];
+    return s;
+  }
+  function addFeedItem() {
+    const isWithdraw = Math.random() > 0.45;
+    const amt = (Math.random() * 280 + 5).toFixed(2);
+    const el = document.createElement('div');
+    el.className = 'feed-item';
+    el.innerHTML = '<span class="addr">' + randAddr() + '</span>' +
+      '<span>' + (isWithdraw ? 'withdrew' : 'deposited') + '</span>' +
+      '<span class="amt">' + amt + ' USDT</span>';
+    feed.prepend(el);
+    while (feed.children.length > 14) feed.removeChild(feed.lastChild);
+  }
+  for (let i = 0; i < 8; i++) addFeedItem();
+  setInterval(addFeedItem, 3800);
+
+  // ===== FAQ toggle =====
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      q.parentElement.classList.toggle('open');
+    });
+  });
+</script>
+
+</body>
+</html>
